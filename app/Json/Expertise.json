@@ -1,0 +1,19 @@
+[{
+        "id": 1,
+        "title": "Modern facade",
+        "desc": "Sleek lines meet reflective glass",
+        "img": "/expertise-1.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Structural craft",
+        "desc": "Building frameworks with precision",
+        "img": "/expertise-2.jpg"
+    },
+    {
+        "id": 3,
+        "title": "Project lead",
+        "desc": "Guiding vision through expertise",
+        "img": "/expertise-3.jpg"
+    }
+]
